@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TianWi</string>
+    <string name="widget_name">TianWi</string>
+    <string name="widget_description">石灰白极简天气</string>
+    <string name="widget_open_app">打开应用</string>
+</resources>
